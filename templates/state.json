@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "global": {
+    "loopCronId": null,
+    "paused": false,
+    "budgetCapUsd": 0,
+    "budgetSpentUsd": 0,
+    "stallMax": 3,
+    "lastTickIso": null
+  },
+  "objectives": [
+    {
+      "id": "OBJ-0001",
+      "title": "Self-test: prove the loop end-to-end",
+      "description": "Throwaway objective the loop completes in one step to prove draft->approve->in_progress->done->self-disable.",
+      "status": "draft",
+      "blockedReason": null,
+      "attempts": 0,
+      "stallCount": 0,
+      "approvedPlan": "Create ~/.openclaw/quickstart/SELFTEST_OK containing 'ok'.",
+      "doneChecks": [
+        "test -f ~/.openclaw/quickstart/SELFTEST_OK",
+        "grep -q ok ~/.openclaw/quickstart/SELFTEST_OK"
+      ],
+      "lastEvidence": null,
+      "budgetSpentUsd": 0,
+      "createdIso": null,
+      "updatedIso": null
+    }
+  ]
+}
